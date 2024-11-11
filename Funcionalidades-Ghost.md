@@ -1,7 +1,0 @@
-| **Funcionalidad**   | **Descripción**                                                                                                                                       |
-|---------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------|
-| **Crear Post**       | Esta funcionalidad permite crear publicaciones con información de interés, incluyendo imágenes, para los miembros del sitio, quienes podrán suscribirse si lo desean. |
-| **Crear Miembros**   | Esta funcionalidad permite crear personas que serán llamadas miembros del sitio, los cuales podrán suscribirse a los posts que se publican en el sitio. |
-| **Crear Página**     | Esta funcionalidad es un tipo de post que se vincula a la página principal del sitio y puede ser accedida mediante un link en el menú principal.        |
-| **Crear Tags**       | Esta funcionalidad permite clasificar los posts y páginas de un sitio mediante palabras cortas, que se crean para ser agregadas y luego utilizadas en filtros para clasificar y encontrar más rápidamente las publicaciones. |
-| Configuración información del sitio | Esta funcionalidad permite configurar información general del sitio como el título y la descripción.|
