@@ -1,3 +1,3 @@
 #### Funcionalidades
-* [Lista funcionalidades](Lista funcionalidades)
+* [Lista funcionalidades](Lista-funcionalidades)
 
