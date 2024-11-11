@@ -5,3 +5,8 @@
 * [Escenarios de prueba](Escenarios-de-prueba)
 ---------------------
 
+#### APIS automatización
+* [Kraken](Kraken)
+* [Playwrigth](Playwrigth)
+---------------------
+
