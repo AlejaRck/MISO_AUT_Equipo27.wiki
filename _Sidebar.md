@@ -19,3 +19,7 @@
 
 * [Project Manager](https://github.com/users/sebastian-blip/projects/2/views/1?pane=issue&itemId=87563291)
 
+### Estrategia de Pruebas
+
+* [Estrategia de Pruebas]([https://docs.google.com/document/d/1KIe3oRjb1ZxrqVTEuPwUSFCAPkm4Q-4N/edit](https://docs.google.com/document/d/1KIe3oRjb1ZxrqVTEuPwUSFCAPkm4Q-4N/edit?authuser=2))
+
