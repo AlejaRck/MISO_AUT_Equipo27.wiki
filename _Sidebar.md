@@ -11,3 +11,7 @@
 * [Playwrigth](Playwrigth)
 ---------------------
 
+### Pro y Contras
+* [Regresión Visual)(Regresión Visual)
+ 
+
