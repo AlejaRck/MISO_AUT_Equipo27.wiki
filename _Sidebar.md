@@ -3,7 +3,7 @@
 ---------------------
 #### Escenarios
 * [Escenarios de prueba](Escenarios-de-prueba)
-* [Escenarios de prueba regresión visual] (Escenarios-de-prueba-rv)
+* [Escenarios de prueba regresión visual](Escenarios-de-prueba-rv)
 ---------------------
 
 #### APIS automatización
