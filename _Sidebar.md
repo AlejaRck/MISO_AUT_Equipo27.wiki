@@ -15,3 +15,7 @@
 * [Regresión Visual](Regresion-Visual)
 --------------------- 
 
+### Project Manager
+
+* [Project Manager](https://github.com/users/sebastian-blip/projects/2/views/1?pane=issue&itemId=87563291)
+
