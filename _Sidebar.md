@@ -12,6 +12,6 @@
 ---------------------
 
 #### Pros y Contras
-* [Regresion Visual)(Regresion-Visual)
+* [Regresión Visual](Regresion-Visual)
 --------------------- 
 
