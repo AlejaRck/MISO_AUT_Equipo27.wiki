@@ -1,16 +1,6 @@
-# Pixelmatch
+## Comparación de herramientas para regresión visual en Ghost
 
-| **Pros**                                          | **Contras**                                              |
-|---------------------------------------------------|----------------------------------------------------------|
-| Alta precisión para detectar cambios sutiles.     | Limitaciones en configurabilidad (sin tolerancias o áreas ignoradas). |
-| Rendimiento eficiente, adecuado para pruebas rápidas. | No incluye herramientas visuales para análisis manual.   |
-| Implementación ligera y sin dependencias.         | Carece de funciones avanzadas para personalización detallada. |
-
-
-# Resemble.js
-
-| **Pros**                                            | **Contras**                                                 |
-|-----------------------------------------------------|-------------------------------------------------------------|
-| Flexibilidad con tolerancias y áreas ignoradas.     | Rendimiento más bajo debido a sus características avanzadas. |
-| Generación de representaciones visuales claras.     | Requiere mayor configuración y tiene una curva de aprendizaje. |
-| Soporte para pruebas de regresión más complejas.    | Puede ser más lento, lo que afecta los tiempos de ejecución en flujos automatizados. |
+| Herramienta | Pros | Contras |
+|---|---|---|
+| **Pixelmatch** |  - Alta precisión para detectar cambios sutiles. <br> - Rendimiento eficiente. <br> - Implementación ligera. | - Limitaciones en la configuración (sin tolerancias o áreas ignoradas). <br> - No incluye herramientas visuales para análisis manual. |
+| **Resemble.js** | - Flexibilidad con tolerancias y áreas ignoradas. <br> - Generación de representaciones visuales claras. <br> - Soporte para pruebas de regresión más complejas. | - Rendimiento más bajo. <br> - Requiere mayor configuración. |
