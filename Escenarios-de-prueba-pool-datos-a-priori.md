@@ -1,4 +1,4 @@
-| **ID Post** | **Escenario**              | **Descripción**                                                                                                                                        |
+| **ID** | **Escenario**              | **Descripción**                                                                                                                                        |
 |--------------|----------------------------|--------------------------------------------------------------------------------------------------------------------------------------------------------|
 | post-001     | Sin imagen                | Este caso evalúa un post con título y contenido, pero omite la inclusión de una imagen. Se utiliza para probar cómo se muestra la información sin recursos visuales. Datos generados con Mockaroo. |
 | post-002     | Sin título y sin imagen   | Proporciona contenido, pero omite tanto el título como la imagen. Útil para verificar cómo el sistema maneja posts minimalistas o incompletos. Datos generados con Mockaroo. |
