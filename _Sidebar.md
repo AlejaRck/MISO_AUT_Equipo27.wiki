@@ -4,6 +4,7 @@
 #### Escenarios
 * [Escenarios de prueba](Escenarios-de-prueba)
 * [Escenarios de prueba regresión visual](Escenarios-de-prueba-rv)
+* [Escenarios de prueba Pool de datos a-priori con mackaroo](Escenarios-de-prueba-pool-datos-a-priori)
 ---------------------
 
 #### APIS automatización
