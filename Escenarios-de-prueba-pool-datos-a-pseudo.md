@@ -15,7 +15,7 @@
 | mem-002       | Sin labels                               | Dejar el campo "labels" vacío. Evalúa si la ausencia de etiquetas es aceptada por el sistema. Datos generados con Faker.            |
 | mem-003       | Sin note                                 | Dejar el campo "note" vacío. Valida si los miembros pueden ser creados sin notas. Datos generados con Faker.                        |
 | mem-004       | Email sin carácter `@`                   | Introducir un correo electrónico inválido (e.g., `userexample.com`). Prueba la validación de correos electrónicos. Datos con Faker. |
-| mem-005       | Labels inválidos                         | Usar caracteres especiales o símbolos no permitidos en etiquetas (e.g., `etiqueta1!@`). Valida las restricciones del campo.         |
+| mem-005       | name con caracteres especiales                        | Usar caracteres especiales o símbolos no permitidos en etiquetas (e.g., `etiqueta1!@`). Valida las restricciones del campo.         |
 | mem-006       | Note muy larga                           | Proporcionar una nota que exceda el límite permitido (más de 1,000 caracteres). Datos generados con Faker.                         |
 | mem-007       | Note con emojis                          | Introducir notas con emojis o caracteres internacionales (e.g., 😀✨你好). Evalúa la compatibilidad del sistema.                     |
 | mem-008       | Todos los campos válidos                 | Probar con datos que cumplan completamente las reglas del negocio. Datos generados con Faker.                                       |
