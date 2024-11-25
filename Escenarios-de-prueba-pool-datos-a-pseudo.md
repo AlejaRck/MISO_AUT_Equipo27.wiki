@@ -1,6 +1,6 @@
 | **ID Page** | **Escenario**                         | **Descripción**                                                                                                                                     |
 |-------------|---------------------------------------|-----------------------------------------------------------------------------------------------------------------------------------------------------|
-| page-001    | Sin contenido ni título              | Dejar todos los campos vacíos. Permite verificar cómo se comporta el sistema cuando no se proporciona ninguna información. Datos generados con Faker. |
+| page-001    | título numerico              | agregar un titulo que sea un numero . Datos generados con Faker. |
 | page-002    | Sin imagen                           | Proporcionar un título y contenido, pero omitir la imagen. Evalúa cómo el sistema maneja páginas sin recursos visuales. Datos generados con Faker.  |
 | page-003    | Sin título                           | Proporcionar contenido, pero omitir el título. Prueba la visualización y manejo de páginas sin encabezados. Datos generados con Faker.             |
 | page-004    | Sin contenido                        | Proporcionar un título, pero omitir el contenido. Evalúa la representación de páginas con encabezado pero sin cuerpo de texto. Datos generados con Faker. |
