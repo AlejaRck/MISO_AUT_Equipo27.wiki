@@ -1,0 +1,13 @@
+| **ID Page** | **Escenario**                         | **Descripción**                                                                                                                                     |
+|-------------|---------------------------------------|-----------------------------------------------------------------------------------------------------------------------------------------------------|
+| page-001    | Sin contenido ni título              | Dejar todos los campos vacíos. Permite verificar cómo se comporta el sistema cuando no se proporciona ninguna información. Datos generados con Faker. |
+| page-002    | Sin imagen                           | Proporcionar un título y contenido, pero omitir la imagen. Evalúa cómo el sistema maneja páginas sin recursos visuales. Datos generados con Faker.  |
+| page-003    | Sin título                           | Proporcionar contenido, pero omitir el título. Prueba la visualización y manejo de páginas sin encabezados. Datos generados con Faker.             |
+| page-004    | Sin contenido                        | Proporcionar un título, pero omitir el contenido. Evalúa la representación de páginas con encabezado pero sin cuerpo de texto. Datos generados con Faker. |
+| page-005    | Título con caracteres especiales     | Proporcionar un título que contenga caracteres como `@#$%^&*`. Evalúa si el sistema puede procesar y almacenar caracteres no alfanuméricos. Datos generados con Faker. |
+| page-006    | Contenido con emojis                 | Probar si el contenido acepta emojis (e.g., 😀🎉). Evalúa la compatibilidad del sistema con caracteres no estándar. Datos generados con Faker.      |
+| page-007    | Solo espacios en blanco              | Introducir espacios en blanco como título, contenido, o ambos. Permite verificar cómo el sistema maneja entradas vacías o mal formateadas. Datos generados con Faker. |
+| page-008    | Contenido con caracteres especiales  | Proporcionar contenido que contenga caracteres especiales como `@#$%^&*` para evaluar la robustez del manejo del texto. Datos generados con Faker. |
+| page-009    | Título demasiado largo              | Usar un título con más de 500 caracteres para probar los límites de longitud y la gestión de títulos extensos. Datos generados con Faker.          |
+| page-010    | Título corto                        | Proporcionar un título de solo un carácter para probar la funcionalidad y las restricciones mínimas de longitud. Datos generados con Faker.        |
+| page-011    | Contenido muy largo                 | Proporcionar contenido extenso para probar cómo el sistema maneja textos largos en términos de almacenamiento y visualización. Datos generados con Faker. |
