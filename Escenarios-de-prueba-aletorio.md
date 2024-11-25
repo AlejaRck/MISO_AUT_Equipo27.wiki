@@ -13,9 +13,8 @@
 | tag-011     | Slug con caracteres especiales               | Introducir un slug con caracteres como `@#$%^&*`. Valida la validación del identificador único.    |
 | tag-012     | Slug con emojis                              | Proporcionar un slug que incluya emojis (e.g., 🏷️🎉). Prueba la compatibilidad con estos caracteres. |
 | tag-013     | Nombre duplicado                             | Usar un nombre que ya exista en la base de datos. Valida la verificación de unicidad.              |
-| tag-014     | Nombre corto                                 | Introducir un nombre extremadamente corto (e.g., 1 carácter).                                      |
-| tag-015     | Slug corto                                   | Introducir un slug extremadamente corto (e.g., 1 carácter).                                        |
-| tag-016     | Descripción muy larga                        | Proporcionar una descripción que supere el límite de caracteres permitidos (e.g., más de 1,000).   |
-| tag-017     | Sin descripción                              | Dejar el campo "description" vacío. Valida la gestión de datos sin descripción.                    |
-| tag-018     | Descripción con caracteres especiales        | Usar caracteres no permitidos en el campo "description" como `@#$%^&*`.                            |
-| tag-019     | Nombre con espacios en blanco                | Introducir un nombre compuesto únicamente por espacios en blanco. Valida la validación de entrada. |
+| tag-014     | Nombre corto                                 | Introducir un nombre extremadamente corto (e.g., 1 carácter).   |                                    
+| tag-015     | Descripción muy larga                        | Proporcionar una descripción que supere el límite de caracteres permitidos (e.g., más de 1,000).   |
+| tag-016     | Sin descripción                              | Dejar el campo "description" vacío. Valida la gestión de datos sin descripción.                    |
+| tag-017     | Descripción con caracteres especiales        | Usar caracteres no permitidos en el campo "description" como `@#$%^&*`.                            |
+| tag-018     | Nombre con espacios en blanco                | Introducir un nombre compuesto únicamente por espacios en blanco. Valida la validación de entrada. |
