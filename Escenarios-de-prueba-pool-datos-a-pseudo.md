@@ -6,7 +6,7 @@
 | page-004    | Sin contenido                        | Proporcionar un título, pero omitir el contenido. Evalúa la representación de páginas con encabezado pero sin cuerpo de texto. Datos generados con Faker. |
 | page-005    | Título con caracteres especiales     | Proporcionar un título que contenga caracteres como `@#$%^&*`. Evalúa si el sistema puede procesar y almacenar caracteres no alfanuméricos. Datos generados con Faker. |
 | page-006    | Contenido con emojis                 | Probar si el contenido acepta emojis (e.g., 😀🎉). Evalúa la compatibilidad del sistema con caracteres no estándar. Datos generados con Faker.      |
-| page-007    | Solo espacios en blanco              | Introducir espacios en blanco como título, contenido, o ambos. Permite verificar cómo el sistema maneja entradas vacías o mal formateadas. Datos generados con Faker. |
+| page-007    | Espacios en blanco al inicio y final del titulo              | Introducir espacios en blanco en el comienzo y en final del titulo,Permite verificar cómo el sistema maneja entradas vacías o mal formateadas. Datos generados con Faker. |
 | page-008    | Contenido con caracteres especiales  | Proporcionar contenido que contenga caracteres especiales como `@#$%^&*` para evaluar la robustez del manejo del texto. Datos generados con Faker. |
 | page-009    | Título demasiado largo              | Usar un título con más de 500 caracteres para probar los límites de longitud y la gestión de títulos extensos. Datos generados con Faker.          |
 | page-010    | Título corto                        | Proporcionar un título de solo un carácter para probar la funcionalidad y las restricciones mínimas de longitud. Datos generados con Faker.        |
