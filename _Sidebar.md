@@ -6,6 +6,8 @@
 * [Escenarios de prueba regresión visual](Escenarios-de-prueba-rv)
 * [Escenarios de prueba Pool de datos a-priori con mackaroo](Escenarios-de-prueba-pool-datos-a-priori)
 * [Escenarios de prueba Pool de datos (pseudo) aleatorio dinámico con Faker](Escenarios-de-prueba-pool-datos-a-pseudo)
+* [Escenarios de prueba datos Escenario aleatorio](Escenarios-de-prueba-aletorio)
+
 ---------------------
 
 #### APIS automatización
