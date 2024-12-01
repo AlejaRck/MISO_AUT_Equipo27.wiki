@@ -25,5 +25,5 @@
 
 ### Estrategia de Pruebas
 
-* [Estrategia de Pruebas](https://docs.google.com/document/d/1KIe3oRjb1ZxrqVTEuPwUSFCAPkm4Q-4N/edit)
+* [Estrategia de Pruebas](https://docs.google.com/document/d/1irrUOI3917czFocgV5iaRvgs1tXvS8fA/edit)
 
