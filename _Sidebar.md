@@ -30,5 +30,5 @@
 
 ### Video Entrega Final
 
-* [Video Entrega Final](https://docs.google.com/document/d/1irrUOI3917czFocgV5iaRvgs1tXvS8fA/edit)
+* [Video Entrega Final](https://drive.google.com/file/d/1YO4eg4HjsoOFcaLIZjS-BgwIMxSOw4nT/view?usp=sharing)
 
